@@ -1,0 +1,27 @@
+BasedOnStyle: Google
+Language: Cpp
+Standard: c++20
+
+AlignAfterOpenBracket: Align
+AlignArrayOfStructures: Right
+AllowShortCaseLabelsOnASingleLine: false
+AllowShortEnumsOnASingleLine: false
+AllowShortFunctionsOnASingleLine: None
+AllowShortLambdasOnASingleLine: None
+AlwaysBreakTemplateDeclarations: Yes
+BinPackArguments: true
+BinPackParameters: true
+BreakConstructorInitializers: BeforeColon
+BreakInheritanceList: BeforeColon
+InsertBraces: true
+BreakBeforeBraces: Allman
+DerivePointerAlignment: false
+PointerAlignment: Left
+SeparateDefinitionBlocks: Always
+AccessModifierOffset: -4
+SpacesBeforeTrailingComments: 2
+ColumnLimit: 120
+IndentWidth: 4
+TabWidth: 4
+UseTab: Never
+MaxEmptyLinesToKeep: 1
